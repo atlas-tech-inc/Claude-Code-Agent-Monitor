@@ -1,0 +1,7 @@
+# Managed by keychain-security/bootstrap/install-into-repo.sh.
+# Bump rev to update; see https://github.com/atlas-tech-inc/keychain-security/blob/main/CHANGELOG.md.
+repos:
+  - repo: https://github.com/atlas-tech-inc/keychain-security
+    rev: v0.1.0
+    hooks:
+      - id: gitleaks
